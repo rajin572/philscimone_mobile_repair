@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@layer components {
+  .text-gradient-color {
+    @apply bg-gradient-to-b from-[#c70039] to-[#c7003955] inline-block text-transparent bg-clip-text;
+  }
+  .bg-gradient-color {
+    @apply bg-gradient-to-tl from-[#c7003999] to-[#c70039];
+  }
+}
+
+@theme default {
+  --color-primary-color: #ffffff;
+  --color-background-color: #030300;
+  --color-secondary-color: #c70039;
+  --color-base-color: #ffffff;
+  --color-anchor-color: #c70039;
+  --color-highlight-color: #eaecfe;
+  --color-lighter-color: #797979;
+  --color-input-color: #efefef;
+  --color-error-color: #e53935;
+  --color-success-color: #16a249;
+  --color-warning-color: #f59f0a;
+  --font-poppins: Poppins, sans-serif;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, #c70039, #c70039);
+  margin-left: 2px;
+  margin-right: 2px;
+  border-radius: 0px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #202020;
+}
+
+.swiper-pagination-bullet {
+  width: 15px !important;
+  height: 15px !important;
+  background-color: #c70039 !important;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+::-moz-selection {
+  color: #ffffff;
+  background: #c70039dd;
+}
+
+::selection {
+  color: #ffffff;
+  background: #c70039dd;
+}
+
+.swiper-button-next:after,
+.swiper-rtl .swiper-button-prev:after {
+  color: #ffffff;
+  padding: 8px 12px;
+  font-size: 1.2rem !important;
+  background-color: #c70039;
+  border-radius: 100%;
+  z-index: 100;
+  margin-right: 50px;
+}
+
+.swiper-button-prev:after,
+.swiper-rtl .swiper-button-next:after {
+  color: #ffffff;
+  padding: 8px 12px;
+  font-size: 1rem !important;
+  background-color: #c70039;
+  border-radius: 100%;
+  z-index: 100;
+  margin-left: 30px;
+}
+
+/* Media query for screens larger than 768px */
+@media (max-width: 767px) {
+  .swiper-button-next:after,
+  .swiper-rtl .swiper-button-prev:after {
+    margin-right: 0px; /* Reset margin-right to 0px */
+  }
+
+  .swiper-button-prev:after,
+  .swiper-rtl .swiper-button-next:after {
+    margin-left: 0px; /* Reset margin-left to 0px */
+  }
+}
+
+.ant-modal {
+  background-image: url("/images/background.png") !important;
+  background-position: center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  border-radius: 10px !important;
+  position: relative !important;
+}
+
+.ant-modal-close {
+  color: #f9f9f9 !important;
+  position: absolute !important;
+  top: 0px !important;
+  right: 0px !important;
+  font-size: 20px !important;
+  background-color: #c70039 !important;
+  border-end-start-radius: 50% !important;
+  width: 40px !important;
+  height: 40px !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+.ant-upload-list-item-name {
+  color: #f9f9f9 !important;
+}

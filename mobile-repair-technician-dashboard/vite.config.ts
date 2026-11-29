@@ -1,0 +1,12 @@
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+import tailwindcss from "@tailwindcss/vite";
+
+// https://vite.dev/config/
+export default defineConfig({
+  plugins: [react(), tailwindcss()],
+  preview: {
+    port: 3002, // make sure this matches your dashboard port
+    allowedHosts: ["technician.mobilephonerepair.org"],
+  },
+});
